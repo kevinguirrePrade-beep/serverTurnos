@@ -1,0 +1,10 @@
+{
+  "turnos": [
+    { "id": 1, "fecha": "2025-05-15", "horaInicio": "09:00", "horaFin": "10:00", "capacidadMaxima": 5, "estado": "activo" },
+    { "id": 2, "fecha": "2025-05-15", "horaInicio": "10:00", "horaFin": "11:00", "capacidadMaxima": 3, "estado": "activo" }
+  ],
+  "reservas": [],
+  "usuarios": [
+    { "id": 1, "email": "admin@turnos.com", "password": "admin123", "rol": "admin" }
+  ]
+}
